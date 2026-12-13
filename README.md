@@ -6,7 +6,7 @@
 >
 The following repository is a list of 4 problems we're going to analyse the Iris Dataset, while performing statistical tests to investigate a claim
 >
-Everything is stored in a Jupyter Notebook, using Python code, with several comments describing and highlighting the code we use along the way. References will be included in the code itself, where appropriate or in the actual markdown cells of the Notebook. 
+All analyses are contained in a Jupyter Notebook, using Python code with comments describing and explaining the methods used throughout the project. References are provided throughout the notebook, either in the relevant Markdown cells or in the code comments where appropriate. Each reference is placed close to the analysis or implementation it supports.
 >
 The Python interpreter is a programming language that is freely accessible and it being the most common language in Data Analysis, it makes sense that we should use it here.
 >
@@ -40,5 +40,21 @@ The following list outlines the packages used:
 >
 For more help in understanding and dealing with each package, please make sure to review and investigate the relevant documentation if anything remains unclear:
 >
+#### Matplotlib
+
+[Matplotlib](https://matplotlib.org/) is a Python library used to create visualisations of data. It provides a wide range of tools for producing graphs and charts, making it easier to identify patterns, trends and relationships within datasets. In this project, Matplotlib is used to create histograms, scatter plots and regression lines to help illustrate the results of the statistical analyses. For more information on how to install Matplotlib, please see the following: https://matplotlib.org/stable/install/index.html
+
+#### SciPy
+
+[SciPy](https://scipy.org/) is a Python library designed for scientific and technical computing. It provides a wide range of mathematical and statistical functions that build upon NumPy. In this project, the `scipy.stats` module is used to work with normal distributions, perform Welch's t-tests and conduct one-way ANOVA. For more information on how to install SciPy, please see the following: https://scipy.org/install/
+
+#### scikit-learn
+
+[scikit-learn](https://scikit-learn.org/) is a Python library designed for machine learning and data analysis. Alongside its machine learning algorithms, it provides access to several built-in datasets commonly used for educational and analytical purposes. In this project, scikit-learn is used to load the Iris dataset, which serves as the basis for all four statistical analyses. For more information on how to install scikit-learn, please see the following: https://scikit-learn.org/stable/install.html
+
+
 - [Numpy Documentation](https://numpy.org/doc/stable/)
 - [Pandas Documentation](https://pandas.pydata.org/docs/index.html)
+- [Matplotlib Documentation](https://matplotlib.org/stable/index.html)
+- [SciPy Documentation](https://docs.scipy.org/doc/scipy/)
+- [scikit-learn Documentation](https://scikit-learn.org/stable/user_guide.html)
