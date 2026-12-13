@@ -6,7 +6,7 @@
 >
 The following repository is a list of 4 problems we're going to analyse the Iris Dataset, while performing statistical tests to investigate a claim
 >
-All analyses are contained in a Jupyter Notebook, using Python code with comments describing and explaining the methods used throughout the project. References are provided throughout the notebook, either in the relevant Markdown cells or in the code comments where appropriate. Each reference is placed close to the analysis or implementation it supports.
+All analyses are contained in a Jupyter Notebook, using Python code with comments describing and explaining the methods used throughout the project. References are provided throughout the notebook, in the relevant Markdown cells following the code where appropriate. Each reference is placed close to the analysis or implementation it supports.
 >
 The Python interpreter is a programming language that is freely accessible and it being the most common language in Data Analysis, it makes sense that we should use it here.
 >
